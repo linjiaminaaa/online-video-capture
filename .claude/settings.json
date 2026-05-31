@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm config *)",
+      "Bash(npm --version)",
+      "Bash(claude plugin *)",
+      "Bash(ssh-keygen -t ed25519 -C 1617439012@qq.com -f __TRACKED_VAR__/.ssh/id_ed25519 -N '')",
+      "Bash(git init *)",
+      "Bash(claude config *)",
+      "Bash(ssh -o StrictHostKeyChecking=accept-new -T git@github.com)",
+      "Bash(git remote *)",
+      "Bash(git add *)"
+    ],
+    "additionalDirectories": [
+      "C:\\Users\\min\\.claude"
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git --version)",
+      "Bash(gh --version)",
+      "Bash(scoop install *)",
+      "Bash(winget install *)",
+      "Bash(git config *)",
+      "Bash(scoop list *)",
+      "Bash(cmd.exe /c \"where /R C:\\\\Program Files gh.exe\")",
+      "Bash(powershell.exe -Command \"\\(Get-Command gh.exe -ErrorAction SilentlyContinue\\).Source; if \\(-not \\(Get-Command gh.exe -ErrorAction SilentlyContinue\\)\\) { Write-Host 'Not found via Get-Command' }\")",
+      "Bash(curl -sL \"https://api.github.com/repos/cli/cli/releases/latest\")",
+      "Bash(mkdir -p __TRACKED_VAR__/bin)",
+      "Bash(curl -sL \"https://github.com/cli/cli/releases/download/v2.93.0/gh_2.93.0_windows_amd64.zip\" -o /tmp/gh.zip)",
+      "Bash(unzip -o /tmp/gh.zip -d /tmp/gh_extract)",
+      "Bash(cp /tmp/gh_extract/*/bin/gh.exe __TRACKED_VAR__/bin/)",
+      "Bash(chmod +x __TRACKED_VAR__/bin/gh.exe)",
+      "Bash(ls -la \"/c/Program Files/\" 2>/dev/null | grep -i git; echo \"---\"; ls -la \"/c/Program Files \\(x86\\)/\" 2>/dev/null | grep -i git; echo \"---\"; ls -la \"/c/Users/min/AppData/Local/Programs/\" 2>/dev/null)",
+      "Read(//c/Program Files//**)",
+      "Read(//c/Program Files \\(x86\\)//**)",
+      "Read(//c/Users/min/AppData/Local/Programs//**)",
+      "Bash(cmd.exe /d /c \"dir \\\\\"C:\\\\\\\\Program Files\\\\\\\\GitHub CLI\\\\\" 2>nul\")",
+      "Bash(cmd.exe /d /c \"dir \\\\\"C:\\\\\\\\Program Files \\(x86\\)\\\\\\\\GitHub CLI\\\\\" 2>nul\")",
+      "Bash(powershell.exe -Command \"[System.Net.WebClient]::new\\(\\).DownloadFile\\('https://github.com/cli/cli/releases/download/v2.93.0/gh_2.93.0_windows_amd64.zip', 'C:\\\\\\\\Users\\\\\\\\min\\\\\\\\AppData\\\\\\\\Local\\\\\\\\Temp\\\\\\\\gh.zip'\\)\")",
+      "Bash(echo \"Exit: $?\")",
+      "Bash(# Check if there might be a winget MSI cache *)",
+      "Read(//c//**)",
+      "Bash(curl -sL \"https://ghproxy.com/https://github.com/cli/cli/releases/download/v2.93.0/gh_2.93.0_windows_amd64.zip\" -o /tmp/gh.zip --connect-timeout 10 --max-time 120)"
+    ]
+  }
+}
